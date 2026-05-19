@@ -1,0 +1,430 @@
+[
+    {
+        "id": "aa9841346e2180ab",
+        "type": "tab",
+        "label": "Flow 1",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "72f30766a8b6ece2",
+        "type": "tab",
+        "label": "Smart Parking",
+        "disabled": false,
+        "info": ""
+    },
+    {
+        "id": "hivemq",
+        "type": "mqtt-broker",
+        "name": "HiveMQ Public",
+        "broker": "broker.hivemq.com",
+        "port": "1883",
+        "clientid": "",
+        "usetls": false,
+        "compatmode": true,
+        "keepalive": "60",
+        "cleansession": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthPayload": "",
+        "closeTopic": "",
+        "closeQos": "0",
+        "closePayload": "",
+        "willTopic": "",
+        "willQos": "0",
+        "willPayload": ""
+    },
+    {
+        "id": "a5801d1715eeb391",
+        "type": "mqtt-broker",
+        "name": "test.mosquitto.org",
+        "broker": "test.mosquitto.org",
+        "port": "1883",
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": "4",
+        "keepalive": "60",
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthRetain": "false",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closeRetain": "false",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willRetain": "false",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "e7f8fef4f23d8504",
+        "type": "global-config",
+        "env": [],
+        "modules": {
+            "node-red-dashboard": "3.6.6"
+        }
+    },
+    {
+        "id": "c15348a1dbf4608b",
+        "type": "ui_base",
+        "theme": {
+            "name": "theme-light",
+            "lightTheme": {
+                "default": "#0094CE",
+                "baseColor": "#0094CE",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif",
+                "edited": false
+            },
+            "darkTheme": {
+                "default": "#097479",
+                "baseColor": "#097479",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif",
+                "edited": false
+            },
+            "customTheme": {
+                "name": "Untitled Theme 1",
+                "default": "#4B7930",
+                "baseColor": "#4B7930",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif"
+            },
+            "themeState": {
+                "base-color": {
+                    "default": "#0094CE",
+                    "value": "#0094CE",
+                    "edited": false
+                },
+                "page-titlebar-backgroundColor": {
+                    "value": "#0094CE",
+                    "edited": false
+                },
+                "page-backgroundColor": {
+                    "value": "#fafafa",
+                    "edited": false
+                },
+                "page-sidebar-backgroundColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "group-textColor": {
+                    "value": "#1bbfff",
+                    "edited": false
+                },
+                "group-borderColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "group-backgroundColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "widget-textColor": {
+                    "value": "#111111",
+                    "edited": false
+                },
+                "widget-backgroundColor": {
+                    "value": "#0094ce",
+                    "edited": false
+                },
+                "widget-borderColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "base-font": {
+                    "value": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif"
+                }
+            },
+            "angularTheme": {
+                "primary": "indigo",
+                "accents": "blue",
+                "warn": "red",
+                "background": "grey",
+                "palette": "light"
+            }
+        },
+        "site": {
+            "name": "Node-RED Dashboard",
+            "hideToolbar": "false",
+            "allowSwipe": "false",
+            "lockMenu": "false",
+            "allowTempTheme": "true",
+            "dateFormat": "DD/MM/YYYY",
+            "sizes": {
+                "sx": 48,
+                "sy": 48,
+                "gx": 6,
+                "gy": 6,
+                "cx": 6,
+                "cy": 6,
+                "px": 0,
+                "py": 0
+            }
+        }
+    },
+    {
+        "id": "main-tab",
+        "type": "ui_tab",
+        "name": "Dashboard",
+        "icon": "fa-car",
+        "order": 1
+    },
+    {
+        "id": "f61d716a697308d6",
+        "type": "ui_tab",
+        "name": "Smart Parking System",
+        "icon": "dashboard",
+        "order": 1,
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "display-group",
+        "type": "ui_group",
+        "name": "Smart Parking",
+        "tab": "main-tab",
+        "order": 1,
+        "disp": true,
+        "width": "6"
+    },
+    {
+        "id": "658f1834264b562b",
+        "type": "ui_group",
+        "name": "Smart Parking System",
+        "tab": "f61d716a697308d6",
+        "order": 1,
+        "disp": true,
+        "width": "10",
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "7a9532aed809e620",
+        "type": "http in",
+        "z": "72f30766a8b6ece2",
+        "name": "GET /",
+        "url": "/parking",
+        "method": "get",
+        "upload": false,
+        "skipBodyParsing": false,
+        "swaggerDoc": "",
+        "x": 380,
+        "y": 280,
+        "wires": [
+            [
+                "b792f588b18da7ec"
+            ]
+        ]
+    },
+    {
+        "id": "b792f588b18da7ec",
+        "type": "template",
+        "z": "72f30766a8b6ece2",
+        "name": "index.html",
+        "field": "payload",
+        "fieldType": "msg",
+        "format": "html",
+        "syntax": "mustache",
+        "template": "<!DOCTYPE html>\n<html lang=\"th\">\n\n<head>\n  <meta charset=\"UTF-8\" />\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n  <title>Smart Parking Dashboard</title>\n  <style>\n    :root {\n      --bg: #0b1020;\n      --panel: rgba(16, 24, 48, 0.82);\n      --line: rgba(255, 255, 255, 0.08);\n      --text: #eef4ff;\n      --muted: #9fb1d1;\n      --green: #22c55e;\n      --red: #ef4444;\n      --blue: #60a5fa;\n      --cyan: #22d3ee;\n      --amber: #f59e0b;\n      --shadow: 0 18px 50px rgba(0, 0, 0, 0.35);\n      --radius: 24px;\n    }\n\n    * {\n      box-sizing: border-box;\n    }\n\n    body {\n      margin: 0;\n      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif;\n      color: var(--text);\n      background:\n        radial-gradient(circle at top left, rgba(34, 211, 238, 0.18), transparent 28%),\n        radial-gradient(circle at top right, rgba(96, 165, 250, 0.18), transparent 30%),\n        linear-gradient(135deg, #06101f 0%, #0b1020 42%, #10172b 100%);\n      min-height: 100vh;\n      padding: 28px;\n    }\n\n    .dashboard {\n      max-width: 1320px;\n      margin: 0 auto;\n      display: grid;\n      gap: 22px;\n    }\n\n    .glass {\n      background: var(--panel);\n      border: 1px solid var(--line);\n      box-shadow: var(--shadow);\n      border-radius: var(--radius);\n      backdrop-filter: blur(16px);\n      -webkit-backdrop-filter: blur(16px);\n    }\n\n    .topbar {\n      padding: 26px 28px;\n      display: flex;\n      justify-content: space-between;\n      align-items: center;\n      gap: 18px;\n      flex-wrap: wrap;\n    }\n\n    .brand {\n      display: flex;\n      align-items: center;\n      gap: 16px;\n    }\n\n    .brand-badge {\n      width: 58px;\n      height: 58px;\n      border-radius: 18px;\n      background: linear-gradient(135deg, rgba(34, 211, 238, 0.25), rgba(96, 165, 250, 0.25));\n      border: 1px solid rgba(255, 255, 255, 0.12);\n      display: grid;\n      place-items: center;\n      font-size: 26px;\n      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08);\n    }\n\n    h1,\n    h2,\n    h3,\n    p {\n      margin: 0;\n    }\n\n    h1 {\n      font-size: clamp(1.5rem, 2.6vw, 2.3rem);\n      letter-spacing: -0.03em;\n    }\n\n    .sub {\n      margin-top: 6px;\n      color: var(--muted);\n      font-size: 0.98rem;\n    }\n\n    .status-pill {\n      display: flex;\n      align-items: center;\n      gap: 10px;\n      padding: 12px 16px;\n      border-radius: 999px;\n      background: rgba(255, 255, 255, 0.05);\n      border: 1px solid rgba(255, 255, 255, 0.08);\n      color: var(--muted);\n      font-size: 0.95rem;\n    }\n\n    .pulse {\n      width: 10px;\n      height: 10px;\n      border-radius: 50%;\n      background: #34d399;\n      box-shadow: 0 0 0 0 rgba(52, 211, 153, 0.7);\n      animation: pulse 1.8s infinite;\n    }\n\n    @keyframes pulse {\n      0% {\n        box-shadow: 0 0 0 0 rgba(52, 211, 153, 0.7);\n      }\n\n      70% {\n        box-shadow: 0 0 0 10px rgba(52, 211, 153, 0);\n      }\n\n      100% {\n        box-shadow: 0 0 0 0 rgba(52, 211, 153, 0);\n      }\n    }\n\n    .stats {\n      display: grid;\n      grid-template-columns: repeat(4, minmax(180px, 1fr));\n      gap: 18px;\n    }\n\n    .stat-card {\n      padding: 22px;\n      position: relative;\n      overflow: hidden;\n    }\n\n    .stat-card::after {\n      content: \"\";\n      position: absolute;\n      inset: auto -20px -35px auto;\n      width: 120px;\n      height: 120px;\n      border-radius: 50%;\n      background: radial-gradient(circle, rgba(255, 255, 255, 0.12), transparent 70%);\n      pointer-events: none;\n    }\n\n    .stat-label {\n      color: var(--muted);\n      font-size: 0.9rem;\n      margin-bottom: 12px;\n    }\n\n    .stat-value {\n      font-size: clamp(1.5rem, 3vw, 2.2rem);\n      font-weight: 700;\n      letter-spacing: -0.03em;\n      margin-bottom: 8px;\n    }\n\n    .stat-meta {\n      font-size: 0.9rem;\n      color: #c9d7ef;\n    }\n\n    .stat-card.green {\n      background: linear-gradient(180deg, rgba(34, 197, 94, 0.12), rgba(16, 24, 48, 0.85));\n    }\n\n    .stat-card.red {\n      background: linear-gradient(180deg, rgba(239, 68, 68, 0.12), rgba(16, 24, 48, 0.85));\n    }\n\n    .stat-card.blue {\n      background: linear-gradient(180deg, rgba(96, 165, 250, 0.12), rgba(16, 24, 48, 0.85));\n    }\n\n    .stat-card.amber {\n      background: linear-gradient(180deg, rgba(245, 158, 11, 0.12), rgba(16, 24, 48, 0.85));\n    }\n\n    .content {\n      display: grid;\n      grid-template-columns: 1.6fr 1fr;\n      gap: 22px;\n      align-items: start;\n    }\n\n    .panel {\n      padding: 22px;\n    }\n\n    .panel-header {\n      display: flex;\n      justify-content: space-between;\n      align-items: center;\n      gap: 12px;\n      margin-bottom: 18px;\n      flex-wrap: wrap;\n    }\n\n    .panel-title {\n      font-size: 1.1rem;\n      font-weight: 700;\n      letter-spacing: -0.02em;\n    }\n\n    .panel-desc {\n      color: var(--muted);\n      font-size: 0.93rem;\n      margin-top: 6px;\n    }\n\n    .legend {\n      display: flex;\n      gap: 14px;\n      flex-wrap: wrap;\n    }\n\n    .legend-item {\n      display: inline-flex;\n      align-items: center;\n      gap: 8px;\n      color: var(--muted);\n      font-size: 0.9rem;\n    }\n\n    .dot {\n      width: 12px;\n      height: 12px;\n      border-radius: 50%;\n      display: inline-block;\n    }\n\n    .map-shell {\n      position: relative;\n      border-radius: 28px;\n      padding: 24px;\n      background:\n        linear-gradient(180deg, rgba(255, 255, 255, 0.03), rgba(255, 255, 255, 0.015)),\n        #11182c;\n      border: 1px solid rgba(255, 255, 255, 0.06);\n      overflow: hidden;\n    }\n\n    .map-shell::before {\n      content: \"\";\n      position: absolute;\n      inset: 0;\n      background-image:\n        linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),\n        linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);\n      background-size: 32px 32px;\n      pointer-events: none;\n      opacity: 0.35;\n    }\n\n    .building {\n      position: relative;\n      z-index: 1;\n      background: linear-gradient(180deg, rgba(96, 165, 250, 0.16), rgba(96, 165, 250, 0.06));\n      border: 1px solid rgba(96, 165, 250, 0.26);\n      border-radius: 22px;\n      padding: 18px 20px;\n      margin-bottom: 20px;\n      display: flex;\n      justify-content: space-between;\n      align-items: center;\n      gap: 16px;\n      flex-wrap: wrap;\n    }\n\n    .building-tag {\n      display: inline-flex;\n      align-items: center;\n      gap: 10px;\n      background: rgba(255, 255, 255, 0.06);\n      border: 1px solid rgba(255, 255, 255, 0.08);\n      padding: 10px 14px;\n      border-radius: 999px;\n      color: #dce8ff;\n      font-size: 0.92rem;\n    }\n\n    .entry-icon {\n      width: 12px;\n      height: 12px;\n      border-radius: 50%;\n      background: var(--cyan);\n      box-shadow: 0 0 16px rgba(34, 211, 238, 0.8);\n    }\n\n    .parking-grid {\n      position: relative;\n      z-index: 1;\n      display: grid;\n      grid-template-columns: repeat(3, minmax(0, 1fr));\n      gap: 18px;\n      margin-bottom: 24px;\n    }\n\n    .slot {\n      position: relative;\n      min-height: 190px;\n      border-radius: 22px;\n      padding: 14px 14px 18px;\n      border: 1px solid rgba(255, 255, 255, 0.08);\n      background: linear-gradient(180deg, rgba(255, 255, 255, 0.04), rgba(255, 255, 255, 0.02));\n      overflow: hidden;\n      transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;\n    }\n\n    .slot:hover {\n      transform: translateY(-3px);\n      border-color: rgba(255, 255, 255, 0.16);\n      box-shadow: 0 16px 24px rgba(0, 0, 0, 0.22);\n    }\n\n    .slot.near-door {\n      box-shadow: inset 0 0 0 1px rgba(34, 211, 238, 0.22);\n    }\n\n    .slot-header {\n      display: flex;\n      justify-content: space-between;\n      align-items: center;\n      gap: 8px;\n      margin-bottom: 12px;\n      position: relative;\n      z-index: 2;\n    }\n\n    .slot-id {\n      font-weight: 700;\n      letter-spacing: 0.02em;\n    }\n\n    .slot-badge {\n      font-size: 0.78rem;\n      padding: 6px 10px;\n      border-radius: 999px;\n      border: 1px solid rgba(255, 255, 255, 0.08);\n      background: rgba(255, 255, 255, 0.05);\n      color: #dbe6f8;\n    }\n\n    .sensor {\n      width: 46px;\n      height: 16px;\n      border-radius: 999px;\n      margin: 0 auto 12px;\n      position: relative;\n      background: linear-gradient(180deg, #dbe8ff, #b8c7e6);\n      box-shadow: inset 0 -2px 4px rgba(0, 0, 0, 0.18), 0 8px 16px rgba(0, 0, 0, 0.2);\n      z-index: 2;\n    }\n\n    .sensor::before,\n    .sensor::after {\n      content: \"\";\n      position: absolute;\n      top: 5px;\n      width: 8px;\n      height: 8px;\n      border-radius: 50%;\n      background: #6b7a96;\n    }\n\n    .sensor::before {\n      left: 10px;\n    }\n\n    .sensor::after {\n      right: 10px;\n    }\n\n    .sensor-wave {\n      position: absolute;\n      top: 36px;\n      left: 50%;\n      transform: translateX(-50%);\n      width: 100px;\n      height: 44px;\n      border-radius: 50%;\n      border: 2px solid rgba(34, 211, 238, 0.25);\n      z-index: 1;\n    }\n\n    .sensor-wave::before,\n    .sensor-wave::after {\n      content: \"\";\n      position: absolute;\n      inset: 6px;\n      border-radius: 50%;\n      border: 2px solid rgba(34, 211, 238, 0.18);\n    }\n\n    .sensor-wave::after {\n      inset: 12px;\n      border-color: rgba(34, 211, 238, 0.12);\n    }\n\n    .car {\n      position: absolute;\n      left: 50%;\n      bottom: 40px;\n      transform: translateX(-50%);\n      width: 84px;\n      height: 120px;\n      border-radius: 24px;\n      z-index: 2;\n      transition: opacity 0.35s ease, transform 0.35s ease;\n      box-shadow: 0 16px 24px rgba(0, 0, 0, 0.3);\n      background: linear-gradient(180deg, #79b8ff, #2a6ee8);\n    }\n\n    .car::before,\n    .car::after {\n      content: \"\";\n      position: absolute;\n      left: 10px;\n      right: 10px;\n      height: 18px;\n      border-radius: 16px;\n      background: rgba(255, 255, 255, 0.14);\n    }\n\n    .car::before {\n      top: 12px;\n    }\n\n    .car::after {\n      bottom: 12px;\n    }\n\n    .slot.empty {\n      background: linear-gradient(180deg, rgba(34, 197, 94, 0.08), rgba(255, 255, 255, 0.02));\n      border-color: rgba(34, 197, 94, 0.2);\n    }\n\n    .slot.occupied {\n      background: linear-gradient(180deg, rgba(239, 68, 68, 0.08), rgba(255, 255, 255, 0.02));\n      border-color: rgba(239, 68, 68, 0.2);\n    }\n\n    .slot.empty .car {\n      opacity: 0;\n      transform: translateX(-50%) translateY(14px) scale(0.95);\n      pointer-events: none;\n    }\n\n    .distance-pill,\n    .time-pill {\n      position: absolute;\n      z-index: 2;\n      padding: 7px 10px;\n      border-radius: 999px;\n      background: rgba(10, 15, 30, 0.72);\n      border: 1px solid rgba(255, 255, 255, 0.08);\n      font-size: 0.78rem;\n      color: #c9d6ed;\n    }\n\n    .distance-pill {\n      right: 12px;\n      bottom: 12px;\n    }\n\n    .time-pill {\n      left: 12px;\n      bottom: 12px;\n    }\n\n    .lane {\n      position: relative;\n      z-index: 1;\n      height: 72px;\n      border-radius: 22px;\n      background:\n        repeating-linear-gradient(90deg,\n          rgba(255, 255, 255, 0.16) 0px,\n          rgba(255, 255, 255, 0.16) 26px,\n          transparent 26px,\n          transparent 44px),\n        linear-gradient(180deg, rgba(255, 255, 255, 0.03), rgba(255, 255, 255, 0.02));\n      border: 1px solid rgba(255, 255, 255, 0.06);\n      display: flex;\n      align-items: center;\n      justify-content: space-between;\n      padding: 0 18px;\n      color: #d8e5f9;\n      overflow: hidden;\n    }\n\n    .lane::before {\n      content: \"\";\n      position: absolute;\n      inset: 50% 14px auto 14px;\n      border-top: 3px dashed rgba(255, 255, 255, 0.18);\n      transform: translateY(-50%);\n    }\n\n    .lane-label {\n      position: relative;\n      z-index: 1;\n      padding: 8px 12px;\n      border-radius: 999px;\n      background: rgba(7, 12, 24, 0.5);\n      border: 1px solid rgba(255, 255, 255, 0.08);\n      font-size: 0.88rem;\n      display: inline-flex;\n      align-items: center;\n      gap: 8px;\n    }\n\n    .arrow {\n      width: 10px;\n      height: 10px;\n      border-top: 2px solid currentColor;\n      border-right: 2px solid currentColor;\n      transform: rotate(45deg);\n    }\n\n    .side-stack {\n      display: grid;\n      gap: 22px;\n    }\n\n    .insight-list {\n      display: grid;\n      gap: 14px;\n      margin-top: 8px;\n    }\n\n    .insight-item {\n      padding: 14px 16px;\n      border-radius: 18px;\n      background: rgba(255, 255, 255, 0.04);\n      border: 1px solid rgba(255, 255, 255, 0.06);\n    }\n\n    .insight-title {\n      font-weight: 600;\n      margin-bottom: 6px;\n    }\n\n    .insight-text {\n      color: var(--muted);\n      font-size: 0.92rem;\n      line-height: 1.55;\n    }\n\n    .bars {\n      display: grid;\n      gap: 14px;\n      margin-top: 10px;\n    }\n\n    .bar-row {\n      display: grid;\n      grid-template-columns: 72px 1fr 70px;\n      gap: 12px;\n      align-items: center;\n    }\n\n    .bar-label,\n    .bar-value {\n      font-size: 0.92rem;\n      color: #dce8ff;\n    }\n\n    .bar-track {\n      position: relative;\n      height: 14px;\n      border-radius: 999px;\n      background: rgba(255, 255, 255, 0.08);\n      overflow: hidden;\n      border: 1px solid rgba(255, 255, 255, 0.05);\n    }\n\n    .bar-fill {\n      position: absolute;\n      inset: 0 auto 0 0;\n      width: var(--w);\n      border-radius: inherit;\n      background: linear-gradient(90deg, rgba(34, 211, 238, 0.95), rgba(96, 165, 250, 0.95));\n      box-shadow: 0 8px 20px rgba(34, 211, 238, 0.22);\n    }\n\n    .footer-note {\n      color: var(--muted);\n      font-size: 0.88rem;\n      margin-top: 12px;\n      line-height: 1.6;\n    }\n\n    @media (max-width: 1100px) {\n      .content {\n        grid-template-columns: 1fr;\n      }\n\n      .stats {\n        grid-template-columns: repeat(2, minmax(180px, 1fr));\n      }\n    }\n\n    @media (max-width: 720px) {\n      body {\n        padding: 16px;\n      }\n\n      .topbar,\n      .panel,\n      .stat-card {\n        padding: 18px;\n      }\n\n      .stats {\n        grid-template-columns: 1fr;\n      }\n\n      .parking-grid {\n        grid-template-columns: 1fr;\n      }\n\n      .bar-row {\n        grid-template-columns: 62px 1fr 60px;\n      }\n\n      .building {\n        align-items: flex-start;\n      }\n    }\n  </style>\n</head>\n\n<body>\n  <main class=\"dashboard\">\n    <section class=\"topbar glass\">\n      <div class=\"brand\">\n        <div class=\"brand-badge\">🅿️</div>\n        <div>\n          <h1>Smart Parking Dashboard</h1>\n          <p class=\"sub\">วิเคราะห์ข้อมูลสด + ข้อมูลย้อนหลัง เพื่อดูพฤติกรรมการใช้งานช่องจอด</p>\n        </div>\n      </div>\n      <div class=\"status-pill\">\n        <span class=\"pulse\"></span>\n        Live Monitoring\n      </div>\n    </section>\n\n    <section class=\"stats\">\n      <article class=\"stat-card glass green\">\n        <div class=\"stat-label\">ช่องว่างทั้งหมด</div>\n        <div class=\"stat-value\" id=\"freeCount\">0 / 3</div>\n        <div class=\"stat-meta\">อัปเดตอัตโนมัติทุก 2 วินาที</div>\n      </article>\n      <article class=\"stat-card glass red\">\n        <div class=\"stat-label\">ช่องที่มีรถจอด</div>\n        <div class=\"stat-value\" id=\"occupiedCount\">0 ช่อง</div>\n        <div class=\"stat-meta\">คำนวณจากข้อมูลเซนเซอร์ล่าสุด</div>\n      </article>\n      <article class=\"stat-card glass blue\">\n        <div class=\"stat-label\">สถานะระบบ</div>\n        <div class=\"stat-value\" id=\"systemStatus\">ONLINE</div>\n        <div class=\"stat-meta\" id=\"lastUpdate\">กำลังเชื่อมต่อ...</div>\n      </article>\n      <article class=\"stat-card glass amber\">\n        <div class=\"stat-label\">ช่องที่แนะนำ</div>\n        <div class=\"stat-value\" id=\"recommendedSlot\">Park 1</div>\n        <div class=\"stat-meta\">Park 1 ใกล้ประตูที่สุด</div>\n      </article>\n    </section>\n\n    <section class=\"content\">\n      <article class=\"panel glass\">\n        <div class=\"panel-header\">\n          <div>\n            <div class=\"panel-title\">แผนผังลานจอดรถ</div>\n            <p class=\"panel-desc\">สีเขียว = ว่าง, สีแดง = เต็ม • Park 1 คือช่องใกล้ประตูที่สุด</p>\n          </div>\n          <div class=\"legend\">\n            <span class=\"legend-item\"><span class=\"dot\" style=\"background: #22c55e\"></span> ว่าง</span>\n            <span class=\"legend-item\"><span class=\"dot\" style=\"background: #ef4444\"></span> เต็ม</span>\n            <span class=\"legend-item\"><span class=\"dot\" style=\"background: #22d3ee\"></span> ใกล้ทางเข้า</span>\n          </div>\n        </div>\n\n        <div class=\"map-shell\">\n          <div class=\"building\">\n            <div>\n              <h3 style=\"font-size: 1.04rem; margin-bottom: 6px;\">อาคาร / ประตูทางเข้า</h3>\n              <p class=\"panel-desc\">Park 1 ถูกกำหนดเป็นช่องที่ใกล้ประตูที่สุด</p>\n            </div>\n            <div class=\"building-tag\">\n              <span class=\"entry-icon\"></span>\n              Main Entrance\n            </div>\n          </div>\n\n          <div class=\"parking-grid\">\n            <div class=\"slot empty near-door\" id=\"park1Card\">\n              <div class=\"slot-header\">\n                <span class=\"slot-id\">Park 1</span>\n                <span class=\"slot-badge\" id=\"park1Status\">FREE</span>\n              </div>\n              <div class=\"sensor\"></div>\n              <div class=\"sensor-wave\"></div>\n              <div class=\"car\"></div>\n              <div class=\"time-pill\" id=\"park1Time\">Time: 0 sec</div>\n              <div class=\"distance-pill\" id=\"park1Label\">Near Entrance</div>\n            </div>\n\n            <div class=\"slot empty\" id=\"park2Card\">\n              <div class=\"slot-header\">\n                <span class=\"slot-id\">Park 2</span>\n                <span class=\"slot-badge\" id=\"park2Status\">FREE</span>\n              </div>\n              <div class=\"sensor\"></div>\n              <div class=\"sensor-wave\"></div>\n              <div class=\"car\"></div>\n              <div class=\"time-pill\" id=\"park2Time\">Time: 0 sec</div>\n              <div class=\"distance-pill\" id=\"park2Label\">Available</div>\n            </div>\n\n            <div class=\"slot empty\" id=\"park3Card\">\n              <div class=\"slot-header\">\n                <span class=\"slot-id\">Park 3</span>\n                <span class=\"slot-badge\" id=\"park3Status\">FREE</span>\n              </div>\n              <div class=\"sensor\"></div>\n              <div class=\"sensor-wave\"></div>\n              <div class=\"car\"></div>\n              <div class=\"time-pill\" id=\"park3Time\">Time: 0 sec</div>\n              <div class=\"distance-pill\" id=\"park3Label\">Available</div>\n            </div>\n          </div>\n\n          <div class=\"lane\">\n            <div class=\"lane-label\"><span class=\"arrow\" style=\"transform: rotate(225deg);\"></span> ทางเข้า /\n              ทางวิ่งภายในลาน</div>\n            <div class=\"lane-label\">ทางออกลานจอด <span class=\"arrow\"></span></div>\n          </div>\n        </div>\n\n        <p class=\"footer-note\">\n          หน้าเว็บนี้เรียก <code>/data</code> สำหรับข้อมูลสด และ <code>/history</code> สำหรับข้อมูลย้อนหลัง\n        </p>\n      </article>\n\n      <aside class=\"side-stack\">\n        <article class=\"panel glass\">\n          <div class=\"panel-header\">\n            <div>\n              <div class=\"panel-title\">Parking Time</div>\n              <p class=\"panel-desc\">เวลาการจอดล่าสุดของแต่ละช่อง</p>\n            </div>\n          </div>\n\n          <div class=\"bars\">\n            <div class=\"bar-row\">\n              <div class=\"bar-label\">Park 1</div>\n              <div class=\"bar-track\">\n                <div class=\"bar-fill\" id=\"park1Bar\" style=\"--w: 0%;\"></div>\n              </div>\n              <div class=\"bar-value\" id=\"park1BarText\">0 sec</div>\n            </div>\n            <div class=\"bar-row\">\n              <div class=\"bar-label\">Park 2</div>\n              <div class=\"bar-track\">\n                <div class=\"bar-fill\" id=\"park2Bar\" style=\"--w: 0%;\"></div>\n              </div>\n              <div class=\"bar-value\" id=\"park2BarText\">0 sec</div>\n            </div>\n            <div class=\"bar-row\">\n              <div class=\"bar-label\">Park 3</div>\n              <div class=\"bar-track\">\n                <div class=\"bar-fill\" id=\"park3Bar\" style=\"--w: 0%;\"></div>\n              </div>\n              <div class=\"bar-value\" id=\"park3BarText\">0 sec</div>\n            </div>\n          </div>\n        </article>\n\n        <article class=\"panel glass\">\n          <div class=\"panel-header\">\n            <div>\n              <div class=\"panel-title\">Insight Summary</div>\n              <p class=\"panel-desc\">สรุปสถานะจากข้อมูลล่าสุด</p>\n            </div>\n          </div>\n\n          <div class=\"insight-list\">\n            <div class=\"insight-item\">\n              <div class=\"insight-title\">ช่องว่างตอนนี้</div>\n              <div class=\"insight-text\" id=\"insightFree\">กำลังโหลดข้อมูล...</div>\n            </div>\n            <div class=\"insight-item\">\n              <div class=\"insight-title\">ช่องที่มีรถจอด</div>\n              <div class=\"insight-text\" id=\"insightOccupied\">กำลังโหลดข้อมูล...</div>\n            </div>\n            <div class=\"insight-item\">\n              <div class=\"insight-title\">คำแนะนำ</div>\n              <div class=\"insight-text\" id=\"insightRecommend\">กำลังประมวลผล...</div>\n            </div>\n          </div>\n        </article>\n\n        <article class=\"panel glass\">\n          <div class=\"panel-header\">\n            <div>\n              <div class=\"panel-title\">Data Analysis</div>\n              <p class=\"panel-desc\">คำนวณค่าเฉลี่ยจากข้อมูลย้อนหลังจริง</p>\n            </div>\n          </div>\n\n          <div class=\"insight-list\">\n            <div class=\"insight-item\">\n              <div class=\"insight-title\">Average Parking Duration</div>\n              <div class=\"insight-text\" id=\"avgParkingStats\">กำลังคำนวณ...</div>\n            </div>\n            <div class=\"insight-item\">\n              <div class=\"insight-title\">Parking Sessions</div>\n              <div class=\"insight-text\" id=\"sessionStats\">กำลังคำนวณ...</div>\n            </div>\n            <div class=\"insight-item\">\n              <div class=\"insight-title\">Near Entrance Behavior</div>\n              <div class=\"insight-text\" id=\"nearDoorInsight\">กำลังวิเคราะห์ Park 1...</div>\n            </div>\n          </div>\n        </article>\n      </aside>\n    </section>\n  </main>\n\n  <script>\n    const PARK_IDS = [\"park1\", \"park2\", \"park3\"];\n    let parkingHistory = {\n      park1: [],\n      park2: [],\n      park3: []\n    };\n\n    function safePark(data, key) {\n      return data?.[key] || { status: \"free\", time: 0 };\n    }\n\n    function formatSeconds(sec) {\n      const value = Number(sec || 0);\n      if (value < 60) return `${value.toFixed(0)} sec`;\n      if (value < 3600) return `${(value / 60).toFixed(1)} min`;\n      return `${(value / 3600).toFixed(2)} hr`;\n    }\n\n    function getAverage(arr) {\n      if (!Array.isArray(arr) || arr.length === 0) return 0;\n      return arr.reduce((sum, val) => sum + Number(val || 0), 0) / arr.length;\n    }\n\n    function updateCard(parkId, parkData) {\n      const card = document.getElementById(`${parkId}Card`);\n      const status = document.getElementById(`${parkId}Status`);\n      const time = document.getElementById(`${parkId}Time`);\n      const label = document.getElementById(`${parkId}Label`);\n\n      const occupied = parkData && parkData.status === \"occupied\";\n\n      card.classList.toggle(\"occupied\", occupied);\n      card.classList.toggle(\"empty\", !occupied);\n\n      status.textContent = occupied ? \"FULL\" : \"FREE\";\n\n      if (parkId === \"park1\") {\n        label.textContent = occupied ? \"Near Entrance / Occupied\" : \"Near Entrance\";\n      } else {\n        label.textContent = occupied ? \"Occupied\" : \"Available\";\n      }\n\n      time.textContent = `Time: ${parkData?.time ?? 0} sec`;\n    }\n\n    function updateBars(data) {\n      const times = PARK_IDS.map(id => Number(data?.[id]?.time || 0));\n      const maxTime = Math.max(...times, 1);\n\n      PARK_IDS.forEach((id) => {\n        const time = Number(data?.[id]?.time || 0);\n        const percent = time > 0 ? Math.max(8, (time / maxTime) * 100) : 0;\n\n        document.getElementById(`${id}Bar`).style.setProperty(\"--w\", `${percent}%`);\n        document.getElementById(`${id}BarText`).textContent = `${time} sec`;\n      });\n    }\n\n    function refreshCounts(data) {\n      const parks = [safePark(data, \"park1\"), safePark(data, \"park2\"), safePark(data, \"park3\")];\n      const occupied = parks.filter(p => p.status === \"occupied\").length;\n      const total = parks.length;\n      const free = total - occupied;\n\n      document.getElementById(\"freeCount\").textContent = `${free} / ${total}`;\n      document.getElementById(\"occupiedCount\").textContent = `${occupied} ช่อง`;\n\n      let recommendedText = \"เต็มทั้งหมด\";\n      if (safePark(data, \"park1\").status !== \"occupied\") {\n        recommendedText = \"Park 1\";\n      } else if (safePark(data, \"park2\").status !== \"occupied\") {\n        recommendedText = \"Park 2\";\n      } else if (safePark(data, \"park3\").status !== \"occupied\") {\n        recommendedText = \"Park 3\";\n      }\n\n      document.getElementById(\"recommendedSlot\").textContent = recommendedText;\n\n      const freeSlots = parks\n        .map((p, i) => p.status !== \"occupied\" ? `Park ${i + 1}` : null)\n        .filter(Boolean);\n\n      const occupiedSlots = parks\n        .map((p, i) => p.status === \"occupied\" ? `Park ${i + 1}` : null)\n        .filter(Boolean);\n\n      document.getElementById(\"insightFree\").textContent =\n        freeSlots.length ? `มี ${free} ช่อง: ${freeSlots.join(\", \")}` : \"ไม่มีช่องว่างในขณะนี้\";\n\n      document.getElementById(\"insightOccupied\").textContent =\n        occupiedSlots.length ? `มี ${occupied} ช่อง: ${occupiedSlots.join(\", \")}` : \"ยังไม่มีรถจอด\";\n\n      document.getElementById(\"insightRecommend\").textContent =\n        recommendedText === \"เต็มทั้งหมด\"\n          ? \"ลานจอดเต็มทั้งหมด กรุณารอรถออก\"\n          : `แนะนำให้เข้าจอดที่ ${recommendedText} โดยให้ Park 1 เป็นช่องใกล้ประตูที่สุด`;\n    }\n\n    function updateAnalysis() {\n      const avg1 = getAverage(parkingHistory.park1);\n      const avg2 = getAverage(parkingHistory.park2);\n      const avg3 = getAverage(parkingHistory.park3);\n\n      const count1 = parkingHistory.park1.length;\n      const count2 = parkingHistory.park2.length;\n      const count3 = parkingHistory.park3.length;\n\n      document.getElementById(\"avgParkingStats\").textContent =\n        `Park 1 เฉลี่ย ${formatSeconds(avg1)} | Park 2 เฉลี่ย ${formatSeconds(avg2)} | Park 3 เฉลี่ย ${formatSeconds(avg3)}`;\n\n      document.getElementById(\"sessionStats\").textContent =\n        `Park 1: ${count1} ครั้ง | Park 2: ${count2} ครั้ง | Park 3: ${count3} ครั้ง`;\n\n      const averages = [\n        { park: \"Park 1\", avg: avg1, count: count1 },\n        { park: \"Park 2\", avg: avg2, count: count2 },\n        { park: \"Park 3\", avg: avg3, count: count3 }\n      ].sort((a, b) => b.avg - a.avg);\n\n      let message = \"Park 1 เป็นช่องใกล้ประตูที่สุด \";\n\n      if ((count1 + count2 + count3) === 0) {\n        message += \"แต่ยังไม่มีข้อมูลย้อนหลังสำหรับวิเคราะห์\";\n      } else if (averages[0].avg === 0) {\n        message += \"แต่ข้อมูลย้อนหลังยังไม่พอสำหรับคำนวณค่าเฉลี่ย\";\n      } else if (averages[0].park === \"Park 1\") {\n        message += `และมีค่าเฉลี่ยเวลาจอดสูงสุด (${formatSeconds(averages[0].avg)}) แสดงว่าช่องใกล้ประตูนี้น่าจะได้รับความนิยมมาก`;\n      } else {\n        message += `แต่ ${averages[0].park} มีค่าเฉลี่ยเวลาจอดสูงสุด (${formatSeconds(averages[0].avg)}) สะท้อนว่าผู้ใช้อาจไม่ได้เลือกช่องใกล้ประตูเสมอไป`;\n      }\n\n      document.getElementById(\"nearDoorInsight\").textContent = message;\n    }\n\n    async function loadHistory() {\n      try {\n        const res = await fetch('/history');\n        if (!res.ok) throw new Error(`HTTP ${res.status}`);\n        const historyData = await res.json();\n\n        parkingHistory = {\n          park1: Array.isArray(historyData?.park1) ? historyData.park1 : [],\n          park2: Array.isArray(historyData?.park2) ? historyData.park2 : [],\n          park3: Array.isArray(historyData?.park3) ? historyData.park3 : []\n        };\n      } catch (err) {\n        console.error(\"โหลดข้อมูลย้อนหลังไม่ได้\", err);\n        parkingHistory = { park1: [], park2: [], park3: [] };\n      }\n    }\n\n    async function loadLiveData() {\n      try {\n        const res = await fetch('/data');\n        if (!res.ok) throw new Error(`HTTP ${res.status}`);\n\n        const data = await res.json();\n\n        updateCard(\"park1\", safePark(data, \"park1\"));\n        updateCard(\"park2\", safePark(data, \"park2\"));\n        updateCard(\"park3\", safePark(data, \"park3\"));\n\n        refreshCounts(data);\n        updateBars(data);\n        updateAnalysis();\n\n        document.getElementById(\"systemStatus\").textContent = \"ONLINE\";\n        document.getElementById(\"lastUpdate\").textContent =\n          \"อัปเดตล่าสุด: \" + new Date().toLocaleTimeString(\"th-TH\");\n      } catch (err) {\n        console.error(\"โหลดข้อมูลสดไม่ได้\", err);\n        document.getElementById(\"systemStatus\").textContent = \"OFFLINE\";\n        document.getElementById(\"lastUpdate\").textContent = \"เชื่อมต่อ /data ไม่สำเร็จ\";\n      }\n    }\n\n    async function initDashboard() {\n      await loadHistory();\n      await loadLiveData();\n    }\n\n    initDashboard();\n    setInterval(loadLiveData, 2000);\n    setInterval(loadHistory, 10000);\n  </script>\n</body>\n\n</html>",
+        "output": "str",
+        "x": 570,
+        "y": 280,
+        "wires": [
+            [
+                "5687ca8cb7ba4f4e"
+            ]
+        ]
+    },
+    {
+        "id": "5687ca8cb7ba4f4e",
+        "type": "http response",
+        "z": "72f30766a8b6ece2",
+        "name": "Response /",
+        "statusCode": "",
+        "headers": {
+            "Content-Type": "text/html; charset=utf-8"
+        },
+        "x": 760,
+        "y": 280,
+        "wires": []
+    },
+    {
+        "id": "5abba7c7ea5f6663",
+        "type": "http in",
+        "z": "72f30766a8b6ece2",
+        "name": "POST /data",
+        "url": "/data",
+        "method": "post",
+        "upload": false,
+        "skipBodyParsing": false,
+        "swaggerDoc": "",
+        "x": 380,
+        "y": 380,
+        "wires": [
+            [
+                "c375d54a4ae584b8"
+            ]
+        ]
+    },
+    {
+        "id": "c375d54a4ae584b8",
+        "type": "function",
+        "z": "72f30766a8b6ece2",
+        "name": "save parking",
+        "func": "let payload = msg.payload;\n\n// เผื่อกรณี payload ยังเป็น string ให้ parse เอง\nif (typeof payload === \"string\") {\n    try {\n        payload = JSON.parse(payload);\n    } catch (e) {\n        msg.payload = {\n            ok: false,\n            error: \"Invalid JSON\",\n            raw: msg.payload\n        };\n        return msg;\n    }\n}\n\nlet data = flow.get(\"parkingData\") || {\n    park1: { status: \"free\", time: 0, distance: -1 },\n    park2: { status: \"free\", time: 0, distance: -1 },\n    park3: { status: \"free\", time: 0, distance: -1 }\n};\n\nlet history = flow.get(\"parkingHistory\") || {\n    park1: [],\n    park2: [],\n    park3: []\n};\n\nlet slot = Number(payload.slot);\nlet status = payload.status || \"free\";\nlet time = Number(payload.time || 0);\nlet distance = Number(payload.distance);\n\nif (isNaN(distance)) {\n    distance = -1;\n}\n\nlet key = \"park\" + slot;\n\nif (!data[key]) {\n    msg.payload = {\n        ok: false,\n        error: \"Invalid slot\",\n        receivedPayload: payload\n    };\n    return msg;\n}\n\nlet oldStatus = data[key].status;\nlet oldTime = data[key].time || 0;\n\ndata[key] = {\n    status: status,\n    time: time,\n    distance: distance,\n    updatedAt: new Date().toLocaleString()\n};\n\n// ถ้ารถออก ให้เก็บเวลาจอดล่าสุด\nif (oldStatus === \"occupied\" && status === \"free\" && oldTime > 0) {\n    history[key].push(oldTime);\n\n    if (history[key].length > 20) {\n        history[key].shift();\n    }\n}\n\nflow.set(\"parkingData\", data);\nflow.set(\"parkingHistory\", history);\n\nmsg.payload = {\n    ok: true,\n    received: {\n        slot: slot,\n        status: status,\n        time: time,\n        distance: distance\n    },\n    data: data\n};\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 750,
+        "y": 380,
+        "wires": [
+            [
+                "02acc5d1f8609ca0",
+                "501d04de792d02bb"
+            ]
+        ]
+    },
+    {
+        "id": "02acc5d1f8609ca0",
+        "type": "http response",
+        "z": "72f30766a8b6ece2",
+        "name": "Response POST /data",
+        "statusCode": "",
+        "headers": {
+            "Content-Type": "application/json"
+        },
+        "x": 1000,
+        "y": 360,
+        "wires": []
+    },
+    {
+        "id": "501d04de792d02bb",
+        "type": "debug",
+        "z": "72f30766a8b6ece2",
+        "name": "debug parks",
+        "active": false,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 980,
+        "y": 420,
+        "wires": []
+    },
+    {
+        "id": "d194339a06d271bc",
+        "type": "http in",
+        "z": "72f30766a8b6ece2",
+        "name": "GET /data",
+        "url": "/data",
+        "method": "get",
+        "upload": false,
+        "skipBodyParsing": false,
+        "swaggerDoc": "",
+        "x": 380,
+        "y": 500,
+        "wires": [
+            [
+                "fd7183b0f167d691"
+            ]
+        ]
+    },
+    {
+        "id": "fd7183b0f167d691",
+        "type": "function",
+        "z": "72f30766a8b6ece2",
+        "name": "get parking",
+        "func": "msg.payload = flow.get(\"parkingData\") || {\n    park1: { status: \"free\", time: 0, distance: -1 },\n    park2: { status: \"free\", time: 0, distance: -1 },\n    park3: { status: \"free\", time: 0, distance: -1 }\n};\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 560,
+        "y": 500,
+        "wires": [
+            [
+                "0d72dcec80b7f814"
+            ]
+        ]
+    },
+    {
+        "id": "0d72dcec80b7f814",
+        "type": "http response",
+        "z": "72f30766a8b6ece2",
+        "name": "Response GET /data",
+        "statusCode": "",
+        "headers": {
+            "Content-Type": "application/json"
+        },
+        "x": 780,
+        "y": 500,
+        "wires": []
+    },
+    {
+        "id": "c88793c45a5f54c1",
+        "type": "http in",
+        "z": "72f30766a8b6ece2",
+        "name": "GET /history",
+        "url": "/history",
+        "method": "get",
+        "upload": false,
+        "skipBodyParsing": false,
+        "swaggerDoc": "",
+        "x": 390,
+        "y": 640,
+        "wires": [
+            [
+                "bd935df178fde7a8"
+            ]
+        ]
+    },
+    {
+        "id": "bd935df178fde7a8",
+        "type": "function",
+        "z": "72f30766a8b6ece2",
+        "name": "get history",
+        "func": "msg.payload = flow.get(\"parkingHistory\") || {\n    park1: [],\n    park2: [],\n    park3: []\n};\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 590,
+        "y": 640,
+        "wires": [
+            [
+                "208fd5fdc91b0ca1"
+            ]
+        ]
+    },
+    {
+        "id": "208fd5fdc91b0ca1",
+        "type": "http response",
+        "z": "72f30766a8b6ece2",
+        "name": "Response GET /history",
+        "statusCode": "",
+        "headers": {
+            "Content-Type": "application/json"
+        },
+        "x": 830,
+        "y": 640,
+        "wires": []
+    }
+]
