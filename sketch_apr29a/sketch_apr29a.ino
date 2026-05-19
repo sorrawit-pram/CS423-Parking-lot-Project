@@ -3,12 +3,12 @@
 #include <HTTPClient.h>
 
 // ---------------- WIFI ----------------
-const char* ssid = "PedGinMhee";
-const char* password = "@nonny27";
+const char* ssid = "WIFINAME"; // -- change this to your wifi name
+const char* password = "WIFIPASSWORD"; // -- change this to your wifi password
 
 // ---------------- SERVER ----------------
 // ngrok URL + /data
-const char* serverName = "https://haemolytic-nicky-hungeringly.ngrok-free.dev/data";
+const char* serverName = "NgrokURL/data"; // -- change this to ur Ngrok URL+/data Example.https://xxxxx.ngrok-free.dev/data
 
 // ---------------- PIN MAP ----------------
 const int trigPins[3] = {25, 26, 14};
